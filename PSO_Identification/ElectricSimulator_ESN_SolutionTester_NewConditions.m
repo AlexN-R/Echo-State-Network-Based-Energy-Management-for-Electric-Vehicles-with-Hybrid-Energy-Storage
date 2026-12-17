@@ -8,8 +8,7 @@
 
 % Main paper:
 % Ribeiro, A. N., MUNOZ, D. M., "Echo State Network-Based Energy Management for
-Electric Vehicles with Hybrid Energy Storage ", under avaliation in Journal of Energy Storage 
-
+%Electric Vehicles with Hybrid Energy Storage ", under avaliation in Journal of Energy Storage 
 % 
 % 
 % 
