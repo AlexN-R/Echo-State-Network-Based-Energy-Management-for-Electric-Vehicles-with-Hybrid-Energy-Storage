@@ -1,19 +1,18 @@
 
 %%% ----------------------------------------------------------------------------
-% Neural EMS Controller for Electric Vehicle with hybrid storage - 1.0.
+% Echo State Network-Based Energy Management for Electric Vehicles with Hybrid Energy Storage - 1.0.
 % Author: Alex do Nascimento Ribeiro (alexnascimentor@gmail.com)
 % Intitution: Universidade de Brasília  (UnB)
 % Department: Departamento de Engenharia Mecânica
-% Local and data:  Brasília, Distrito Federal, Brasil  - 2024
-
+% Local and data:  Brasília, Distrito Federal, Brasil  - 2026
 % Main paper:
-% Ribeiro, A. N., MUNOZ, D. M., "Neural Network Controller for Hybrid Energy
-% Management System Applied to Electric Vehicles ", under avaliation in Journal of Energy Storage 
-
+% Ribeiro, A. N., MUNOZ, D. M., "Echo State Network-Based Energy Management for
+%Electric Vehicles with Hybrid Energy Storage ", under avaliation in Journal of Energy Storage 
 % 
 % 
 % 
 %%% ----------------------------------------------------------------------------
+
 %clear all
 close all
 
