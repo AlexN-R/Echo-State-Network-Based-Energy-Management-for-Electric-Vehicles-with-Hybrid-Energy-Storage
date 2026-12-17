@@ -1,3 +1,17 @@
+%%% ----------------------------------------------------------------------------
+% Echo State Network-Based Energy Management for Electric Vehicles with Hybrid Energy Storage - 1.0.
+% Author: Alex do Nascimento Ribeiro (alexnascimentor@gmail.com)
+% Intitution: Universidade de Brasília  (UnB)
+% Department: Departamento de Engenharia Mecânica
+% Local and data:  Brasília, Distrito Federal, Brasil  - 2026
+% Main paper:
+% Ribeiro, A. N., MUNOZ, D. M., "Echo State Network-Based Energy Management for
+%Electric Vehicles with Hybrid Energy Storage ", under avaliation in Journal of Energy Storage 
+% 
+% 
+% 
+%%% ----------------------------------------------------------------------------
+
 clear all
 
 % Power load time serie  
